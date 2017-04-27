@@ -1,1 +1,3 @@
-Mô tả chức năng của NodeShop
+# Chức năng cơ bản của NodeShop
+
+# Hướng dẫn cài đặt
