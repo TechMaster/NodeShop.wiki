@@ -1,4 +1,4 @@
-# sử  dụng từng câu lệnh =>code rối rắm
+# sử  dụng từng câu lệnh => code rối rắm
 ```
 product.selectHot(10)
             .then(data => {
