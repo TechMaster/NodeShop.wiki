@@ -21,7 +21,6 @@ Gửi đơn hàng
 ```
 Liên hệ/góp ý với shop
 ```
-```
 
 # Hướng dẫn cài đặt
 ```
