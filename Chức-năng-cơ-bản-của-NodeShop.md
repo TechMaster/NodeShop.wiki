@@ -1,5 +1,4 @@
-# 1. Chức năng cơ bản của NodeShop
-
+ 
 #### a. Đăng ký, đăng nhập, chỉnh sửa thông tin cá nhân.
 
 #### b. Tìm kiếm :
@@ -21,19 +20,3 @@ Gửi đơn hàng
 ```
 
 #### e. Liên hệ/góp ý với shop
-
-
-# 2. Hướng dẫn cài đặt
-```
-npm install
-
-node index.js
-
-http://localhost:3002
-```
-
-#### Chạy app sử dụng nightmare
-```
-node nightmare/crawl_all.js (crawl dữ liệu điện thoại)
-node nightmare/crawl_pk.js (crawl dữ liệu phụ kiện)
-```
