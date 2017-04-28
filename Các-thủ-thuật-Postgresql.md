@@ -1,4 +1,4 @@
-# sử  dụng từng câu lệnh => code rối rắm
+# Sử  dụng từng câu lệnh => code rối rắm
 ```
 product.selectHot(10)
             .then(data => {
@@ -21,7 +21,7 @@ product.selectHot(10)
             })
 ```
 
-# gộp các câu lệnh lại với nhau => code gọn gàng hơn:
+# Gộp các câu lệnh lại với nhau => code gọn gàng hơn:
 ```
 db.task(t => {
             return t.batch([
