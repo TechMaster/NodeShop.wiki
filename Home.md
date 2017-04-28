@@ -2,8 +2,9 @@
 
 # Hướng dẫn cài đặt
 npm install
-```
+
 node index.js
+
 http://localhost:3002
 ```
 Chạy app sử dụng nightmare
