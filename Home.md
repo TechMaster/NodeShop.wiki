@@ -1,9 +1,9 @@
 # Chức năng cơ bản của NodeShop
 ```
 Đăng ký, đăng nhập, chỉnh sửa thông tin cá nhân.
-
-Tìm kiếm :
 ```
+```
+Tìm kiếm :
 Tìm kiếm sản phẩm theo loại: điện thoại hoặc phụ kiện điện thoại
 Tìm kiếm sản phẩm theo mức giá.
 Tìm kiếm sản phẩm theo hãng sản xuất: OPPO, SAMSUNG, APPLE,...
