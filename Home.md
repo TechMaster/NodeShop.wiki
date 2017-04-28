@@ -1,8 +1,7 @@
 # Chức năng cơ bản của NodeShop
 ```
-```
 Đăng ký, đăng nhập, chỉnh sửa thông tin cá nhân.
-```
+
 Tìm kiếm :
 ```
 Tìm kiếm sản phẩm theo loại: điện thoại hoặc phụ kiện điện thoại
