@@ -2,7 +2,6 @@
 
 # Hướng dẫn cài đặt
 npm install
-## Run
 node index.js
 http://localhost:3002
 
