@@ -1,29 +1,29 @@
-# Chức năng cơ bản của NodeShop
+# 1. Chức năng cơ bản của NodeShop
 
-#### Đăng ký, đăng nhập, chỉnh sửa thông tin cá nhân.
+#### a. Đăng ký, đăng nhập, chỉnh sửa thông tin cá nhân.
 
-#### Tìm kiếm :
+#### b. Tìm kiếm :
 ```
 Tìm kiếm sản phẩm theo loại: điện thoại hoặc phụ kiện điện thoại
 Tìm kiếm sản phẩm theo mức giá.
 Tìm kiếm sản phẩm theo hãng sản xuất: OPPO, SAMSUNG, APPLE,...
 ```
-#### Xem sản phẩm: 
+#### c. Xem sản phẩm: 
 ```
 Xem danh sách sản phẩm
 Xem chi tiết thông tin của sản phẩm
 ```
 
-#### Đặt hàng:
+#### d. Đặt hàng:
 ```
 Thêm sản phẩm vào giỏ hàng
 Gửi đơn hàng
 ```
 
-#### Liên hệ/góp ý với shop
+#### e. Liên hệ/góp ý với shop
 
 
-# Hướng dẫn cài đặt
+# 2. Hướng dẫn cài đặt
 ```
 npm install
 
