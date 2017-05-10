@@ -1,8 +1,13 @@
 # LOCAL USER AUTHENTICATION - Thuần đăng ký và đăng nhập sử dụng email và password
-### Sửa config của database trong file config.json cho phù hợp
+
+### Sửa config của database trong file config.json cho phù hợp. Trong DB có 1 bảng user_account chứa thông tin người dùng
+
+```
+ CREATE TABLE user_account(user_id serial PRIMARY KEY, email TEXT NOT NULL UNIQUE, pass TEXT NOT NULL, fullname TEXT NOT NULL, gender TEXT, address TEXT, agreement TEXT);
+```
 
 ## Các bước xử lí log in hay sign up request
-1. **Sign-up **  Người dùng nhập email và password vào sign up form -> gửi qua POST request -> 
+1. **Sign-up**  Người dùng nhập email và password vào sign up form -> gửi qua POST request -> 
 2. Trên server kiểm tra xem email này có trùng lập không -> nếu không trùng, băm password với bcryptjs  -> lưu vào cơ sở dữ liệu 
 3. **Log-in** Gửi log in form qua POST request -> dùng hàm compare password của bcryptjs -> nếu kiểm tra đúng -> cho phép log in
 
