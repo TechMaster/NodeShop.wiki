@@ -8,3 +8,26 @@
 6. test chứa các unit test
 7. postgresql_backup: chứa script để back up cơ sở dữ liệu
 
+```
+.
+├── config
+├── data
+├── models
+├── nightmare
+│   ├── config
+│   └── images
+│       ├── phukien
+│       └── product
+├── public
+│   ├── bootstrap
+│   ├── css
+│   ├── fonts
+│   ├── images
+│   │   ├── phukien
+│   │   └── products
+│   ├── js
+│   ├── owlcarousel
+│   └── svg
+├── routes
+└── views
+```
