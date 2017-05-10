@@ -11,9 +11,8 @@ CREATE TABLE orders(orders_id NOt NULL RIMARY KEY, user_id TEXT, name TEXT, phon
 - Sau khi khách hàng đã chọn lựa được sản phẩm ưng ý vào trong giỏ hàng rồi, nếu khách hàng muốn đặt mua thì điền các thông tin cá nhân vào và gửi đơn hàng đi.
 
 ### Các bước làm:
-```
+
 1. kiểm tra cookies.cart:
 + Nếu chưa có thì gán = id và session.cart =rỗng.
 + nếu có thì ktra session.cart = rỗng thì tra trong database. Nếu trong database có thì cho vào trong session.cart
 2. khi người dùng thêm sp vào giỏ hàng thì sẽ cập nhật vào session và database.
-```
