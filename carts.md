@@ -1,4 +1,4 @@
-### Sửa config của database trong file config.json cho phù hợp. Trong DB có 2 bảng: carts và orders chứa thông tin người dùng
+### Sửa config của database trong file config.json cho phù hợp. Trong DB có 3 bảng: carts và orders và detail_orders chứa dữ liệu
 ```
 CREATE TABLE carts(id NOt NULL RIMARY KEY, session_user_id TEXT,product_id TEXT, qty);
 CREATE TABLE orders(orders_id NOt NULL RIMARY KEY, user_id TEXT, name TEXT, phone TEXT, email TEXT , address TEXT, node TEXT,total INTEGER, method TEXT, order_date TEXT, delivery_date TEXT,status TEXT);
