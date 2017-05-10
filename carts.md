@@ -2,6 +2,7 @@
 ```
 CREATE TABLE carts(id NOt NULL RIMARY KEY, session_user_id TEXT,product_id TEXT, qty);
 CREATE TABLE orders(orders_id NOt NULL RIMARY KEY, user_id TEXT, name TEXT, phone TEXT, email TEXT , address TEXT, node TEXT,total INTEGER, method TEXT, order_date TEXT, delivery_date TEXT,status TEXT);
+CREATE TABLE detailed_orders(detailed_orders_id NOt NULL RIMARY KEY, orders_id TEXT,product_id TEXT, qantity TEXT, price TEXT);
 ```
 ### Mô tả carts:
 
